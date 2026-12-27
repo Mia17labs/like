@@ -1,0 +1,83 @@
+# .github/workflows/gate.yml — CI in three parallel tracks:
+# gate (same command as `sh scripts/gate-full.sh`), coverage and e2e (+ savekeys).
+# The job fails if a metric rises; an oracle improvement (lower baseline) does not break CI.
+name: gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: gate-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # CI serves local mode (no Supabase, no secrets).
+  VITE_E2E_LOCAL: '1'
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: react
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: react/package-lock.json
+      - name: deps
+        run: npm ci
+      - name: gate-full (local = CI)
+        run: sh scripts/gate-full.sh
+
+  coverage:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: react
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: react/package-lock.json
+      - name: deps
+        run: npm ci
+      - name: coverage (thresholds)
+        run: npm run test:coverage
+
+  e2e:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: react
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: react/package-lock.json
+      - name: deps
+        run: npm ci
+      - name: browsers
+        run: npx playwright install --with-deps chromium
+      - name: build (serves dist/ to e2e)
+        run: npm run build:e2e
+      - name: critical e2e + layout (split specs, 4 workers)
+        run: npx playwright test --workers=4
+      # Dev :8902 in the SAME step (Actions kills background processes when the step closes).
+      - name: e2e savekeys (dev :8902)
+        run: |
+          npm run dev -- --host 127.0.0.1 > /tmp/mialike-dev.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:8902/ >/dev/null && break; sleep 2; done
+          curl -sf http://127.0.0.1:8902/ >/dev/null || { echo "--- dev log ---"; tail -n 30 /tmp/mialike-dev.log; exit 7; }
+          npm run test:e2e:savekeys

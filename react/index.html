@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.simpleicons.org https://image.pollinations.ai https://*.googleapis.com https://maps.googleapis.com https://www.google.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.puter.com wss://api.puter.com http://127.0.0.1:* http://localhost:* ws://127.0.0.1:* ws://localhost:* https://openrouter.ai https://api.openai.com https://api.deepseek.com https://api.x.ai https://api.llama-api.com https://api.perplexity.ai https://api.together.xyz https://api.mistral.ai https://api.eu.mistral.ai https://api.anthropic.com https://api.cohere.ai https://dashscope.aliyuncs.com https://api.orcarouter.ai https://orcarouter.ai https://opencode.ai https://generativelanguage.googleapis.com https://maps.googleapis.com https://places.googleapis.com https://geocoding.googleapis.com https://vision.googleapis.com https://addressvalidation.googleapis.com https://areainsights.googleapis.com https://www.googleapis.com https://api.foursquare.com https://atlas.microsoft.com https://api.openmart.ai https://api.outscraper.cloud https://api.yelp.com https://api.content.tripadvisor.com https://api.brandfetch.io https://api.elevenlabs.io https://api-inference.huggingface.co https://router.huggingface.co https://api.stability.ai https://fal.run https://queue.fal.run https://api.telegram.org https://api.emailjs.com https://api.smspool.net https://api.iplogger.org https://api.hunter.io https://api.anymailfinder.com https://api.apollo.io https://api.builtwith.com https://api.wappalyzer.com https://company.clearbit.com https://graph.facebook.com https://*.amazonaws.com https://overpass-api.de https://lz4.overpass-api.de https://overpass.kumi.systems https://overpass.osm.ch https://nominatim.openstreetmap.org https://geocoding-api.open-meteo.com https://cloudflare-dns.com https://ip-api.com https://crt.sh https://web.archive.org https://raw.githubusercontent.com; frame-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self';">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+<title>MiaLike</title>
+<meta name="description" content="MiaLike — radar comercial con IA: descubre negocios reales, puntúalos y contáctalos por WhatsApp, email o Telegram.">
+<meta name="theme-color" content="#030405">
+  <link rel="icon" type="image/png" href="assets/branding/favicon.png?v=5">
+  <link rel="apple-touch-icon" href="assets/branding/favicon.png?v=5">
+  <link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.puter.com">
+<link rel="preconnect" href="https://tile.openstreetmap.org">
+
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/hub-header-solo.css">
+<link rel="stylesheet" href="css/controls.css">
+<link rel="stylesheet" href="css/topbar.css">
+<link rel="stylesheet" href="css/connect.css">
+<link rel="stylesheet" href="css/panel.css">
+<link rel="stylesheet" href="css/tail.css?v=0.9.20">
+<link rel="stylesheet" href="css/zonefan.css">
+<link rel="stylesheet" href="css/toast.css">
+<link rel="stylesheet" href="css/ficha.css">
+<link rel="stylesheet" href="css/bandeja.css">
+<link rel="stylesheet" href="css/listas.css">
+<link rel="stylesheet" href="css/src-tags.css">
+<link rel="stylesheet" href="css/ana360.css">
+<link rel="stylesheet" href="css/mailer.css">
+<link rel="stylesheet" href="css/mpick.css">
+<link rel="stylesheet" href="css/claude.css">
+<link rel="stylesheet" href="css/narrow.css">
+</head>
+<body>
+<div class="liquid"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<div id="hubGate" class="hub-gate hidden"></div>
+
+<div id="loginGate" class="login-gate"></div>
+
+<span id="btnSidebarReopen"></span>
+<div class="app">
+
+<aside class="sidebar" id="appSidebar"></aside>
+
+<div class="shell">
+  <div class="topbar" id="appTopbar"></div>
+
+  <main id="content" role="main">
+    <h1 id="appPageTitle" class="sr-only">MiaLike · Centro de mando</h1>
+    <div id="root"></div>
+
+    
+  </main>
+</div>
+</div>
+
+<div class="wp-modal" id="webPreviewModal"></div>
+
+<div class="wp-modal" id="bugReportModal"></div>
+
+<div class="wchat-full-modal" id="wchatFullModal"></div>
+
+<span id="connJumpTopBtn" hidden></span>
+<div id="toasts"></div>
+
+<script type="module" src="/src/main.tsx"></script>
+
+
+<div id="webChatAppleModal" class="apple-win-modal" hidden aria-hidden="true"></div>
+
+<div class="apple-win-modal" id="protoAppleModal" hidden role="dialog" aria-modal="true"></div>
+</body>
+</html>

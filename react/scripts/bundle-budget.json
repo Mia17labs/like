@@ -1,0 +1,18 @@
+{
+ "medido": {
+  "initialRaw": 1861318,
+  "initialGzip": 583941,
+  "totalRaw": 2964587,
+  "totalGzip": 880053,
+  "maxChunkRaw": 423667,
+  "maxChunk": "vendor-react.js",
+  "jsFiles": 96
+ },
+ "techo": {
+  "initialRaw": 1917158,
+  "initialGzip": 601460,
+  "totalRaw": 3053525,
+  "totalGzip": 906455,
+  "maxChunkRaw": 436378
+ }
+}

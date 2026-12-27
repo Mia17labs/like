@@ -1,0 +1,48 @@
+
+@layer base {
+.sidebar > .brand-logo-only {
+  display:flex;
+  justify-content:center;
+  flex-shrink:0;
+  padding:18px 8px;
+  margin-bottom:8px;
+}
+.brand-logo-only .brand-logo {
+  display:block;
+  width:min(100%, 158px);
+  height:auto;
+}
+.btn {
+  background:rgba(255,255,255,.035);
+  border:1px solid var(--edge);
+  color:var(--txt);
+  font-weight:550;
+  transition:background-color .15s ease,border-color .15s ease,color .15s ease;
+}
+.btn:hover {background:var(--edge);border-color:var(--hi)}
+.btn:active {background:var(--hi)}
+.btn:focus-visible {outline:2px solid var(--aqua);outline-offset:2px}
+.btn-primary{background:var(--action-blue);border-color:transparent;color:#fff;font-weight:650}
+.btn-primary:hover{background:var(--action-hover);color:#fff}
+.btn-ghost {background:none;border-color:transparent;color:var(--sec)}
+.btn-ghost:hover {color:var(--txt);background:var(--edge)}
+.btn-danger {background:none;border-color:var(--edge);color:#ffc1bf}
+.btn-danger:hover {background:rgba(251,113,133,.12);border-color:rgba(251,113,133,.35)}
+.btn-mini {border-radius:6px}
+@media (prefers-reduced-motion:reduce) {.btn{transition:none}}
+
+.btn:disabled,
+.btn[aria-disabled="true"]{
+  opacity:.45;
+  cursor:not-allowed;
+  transform:none;
+  box-shadow:none;
+  filter:saturate(.5);
+}
+
+.btn .ui-ico{flex-shrink:0;opacity:.9;}
+.btn-mini .ui-ico{width:14px;height:14px;}
+.btn-primary .ui-ico{opacity:1;}
+.opp-ct .ui-ico,
+.kan-ct-item .ui-ico{width:13px;height:13px;flex-shrink:0;opacity:.85;}
+}

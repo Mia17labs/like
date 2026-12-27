@@ -1,0 +1,25 @@
+
+@layer base {
+
+@media (max-width:600px){
+  #view-connect .conn-jump#connJumpBar{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin;}
+  #view-connect .conn-jump-a{flex:0 0 auto;white-space:nowrap;}
+}
+
+@media (max-width:480px){
+  #view-connect .conn-sec-head{gap:10px;padding:10px 8px;}
+  #view-connect .conn-sec-num{width:32px;height:32px;border-radius:10px;}
+  #view-connect .conn-sec-num .conn-ico{width:16px;height:16px;}
+  #view-connect .conn-sec-head h3{font-size:15px;}
+  #view-connect .conn-fold-btn-lg{min-width:36px;min-height:32px;margin-top:0;padding:4px 8px;font-size:15px;}
+}
+
+@media (max-width:260px){
+  #view-connect .conn-sec-num{display:none;}
+}
+
+@media (max-width:200px){
+  #view-connect .conn-sec-head{flex-wrap:wrap;}
+  #view-connect .conn-sec-head > div{flex:1 1 110px;}
+}
+}

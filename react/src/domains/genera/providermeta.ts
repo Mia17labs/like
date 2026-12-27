@@ -1,0 +1,37 @@
+export const BEDROCK_FALLBACK = [
+    { modelId: 'us.amazon.nova-pro-v1:0', providerName: 'Amazon', modelName: 'Nova Pro' },
+    { modelId: 'us.amazon.nova-lite-v1:0', providerName: 'Amazon', modelName: 'Nova Lite' },
+    { modelId: 'us.amazon.nova-micro-v1:0', providerName: 'Amazon', modelName: 'Nova Micro' },
+    { modelId: 'global' + '.anthropic.claude-opus-5-6', providerName: 'Anthropic', modelName: 'Claude Opus 5.6' },
+    { modelId: 'global' + '.anthropic.claude-sonnet-5-6', providerName: 'Anthropic', modelName: 'Claude Sonnet 5.6' },
+    { modelId: 'anthropic.claude-haiku-5-5', providerName: 'Anthropic', modelName: 'Claude Haiku 5.5' },
+    { modelId: 'us.meta.llama4-maverick-v1:0', providerName: 'Meta', modelName: 'Llama 4 Maverick' },
+    { modelId: 'eu.mistral.mistral-large-v1:0', providerName: 'Mistral', modelName: 'Mistral Large' },
+    { modelId: 'amazon.titan-text-premier-v1:0', providerName: 'Amazon', modelName: 'Titan Text Premier' }
+];
+export const PROVIDER_META: Record<string, { placeholder: string; hint: string; color: string; logo: string }> = {
+puter: { placeholder: '— (no own key)', hint: 'js.puter.com · User-Pays', color: '#38e1ff', logo: 'assets/branding/logo-768.png?v=7' },
+openrouter: { placeholder: 'sk-or-v1-...', hint: 'openrouter.ai · free :free', color: '#10a37f', logo: 'https://cdn.simpleicons.org/openrouter/10a37f' },
+qwen: { placeholder: 'sk-xxxx (DashScope)', hint: 'Alibaba Cloud · DashScope', color: '#ff6a00', logo: 'https://cdn.simpleicons.org/alibabadotcom/FF6A00' },
+anthropic: { placeholder: 'sk-ant-api03-...', hint: 'console.anthropic.com', color: '#d4a27f', logo: 'https://cdn.simpleicons.org/anthropic/D4A27F' },
+openai: { placeholder: 'sk-proj-... or sk-...', hint: 'platform.openai.com', color: '#10a37f', logo: '' },
+google: { placeholder: 'AIzaSy… (aistudio.google.com)', hint: 'Gemini · not Places', color: '#4285f4', logo: 'https://cdn.simpleicons.org/googlegemini/4285F4' },
+deepseek: { placeholder: 'sk-… (DeepSeek)', hint: 'platform.deepseek.com', color: '#4d6bfe', logo: 'https://cdn.simpleicons.org/deepseek/4D6BFE' },
+mistral: { placeholder: 'Mistral API key', hint: 'console.mistral.ai · EU optional', color: '#ff7000', logo: 'https://cdn.simpleicons.org/mistralai/FF7000' },
+xai: { placeholder: 'xai-...', hint: 'console.x.ai', color: '#e8e8e8', logo: '' },
+meta: { placeholder: 'MODEL_API_KEY (api.meta.ai)', hint: 'Meta Model API · muse-spark', color: '#0668e1', logo: 'https://cdn.simpleicons.org/meta/0668E1' },
+cohere: { placeholder: 'Cohere token', hint: 'dashboard.cohere.com', color: '#39594d', logo: '' },
+perplexity: { placeholder: 'pplx-...', hint: 'perplexity.ai', color: '#20b8cd', logo: 'https://cdn.simpleicons.org/perplexity/20B8CD' },
+together: { placeholder: 'Together API key', hint: 'api.together.xyz', color: '#0f6fff', logo: '' },
+hunter: { placeholder: '…', hint: 'hunter.io', color: '#FF5722', logo: '' },
+places: { placeholder: 'AIza…', hint: 'Google Places', color: '#34A853', logo: 'https://cdn.simpleicons.org/googlemaps/34A853' },
+bedrock: { placeholder: 'AWS Access Key', hint: 'AWS Bedrock in Connections', color: '#ff9900', logo: '' },
+huggingface: { placeholder: 'hf_…', hint: 'huggingface.co/settings/tokens', color: '#FFD21E', logo: 'https://cdn.simpleicons.org/huggingface/FFD21E' },
+stability: { placeholder: 'sk-…', hint: 'platform.stability.ai', color: '#A478FF', logo: '' },
+fal: { placeholder: '…', hint: 'fal.ai', color: '#38E1FF', logo: 'https://cdn.simpleicons.org/fastapi/38E1FF' },
+shopify: { placeholder: 'shpat_…', hint: 'Shopify Admin API', color: '#95BF47', logo: 'https://cdn.simpleicons.org/shopify/95BF47' },
+woo: { placeholder: 'ck_…', hint: 'WooCommerce REST', color: '#7F54B3', logo: 'https://cdn.simpleicons.org/woocommerce/7F54B3' },
+elevenlabs: { placeholder: '…', hint: 'elevenlabs.io', color: '#F0F0F0', logo: 'https://cdn.simpleicons.org/elevenlabs/FFFFFF' },
+pollinations: { placeholder: '—', hint: 'pollinations.ai', color: '#A78BFA', logo: 'https://cdn.simpleicons.org/huggingface/A78BFA' },
+gemini: { placeholder: 'AIza…', hint: 'Google AI Studio', color: '#4285F4', logo: 'https://cdn.simpleicons.org/googlegemini/4285F4' }
+};

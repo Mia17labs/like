@@ -1,0 +1,12 @@
+# MiaLike · PERF-MEDIR fix #1: compresión en el borde.
+# Documentado el 2026-10-22: el docroot servía texto SIN comprimir (styles.css
+# 273 KB brutos; ~3 MB por arranque entre JS+CSS). DEFLATE baja el texto un
+# 70-80 % sin tocar la app. IfModule guard: si el módulo faltara, el servidor
+# sigue igual que antes (fichero inerte).
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml application/xml
+  AddOutputFilterByType DEFLATE text/css text/javascript application/javascript application/x-javascript
+  AddOutputFilterByType DEFLATE application/json image/svg+xml
+  AddOutputFilterByType DEFLATE font/ttf font/otf application/font-woff application/vnd.ms-fontobject image/x-icon
+</IfModule>

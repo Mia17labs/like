@@ -1,0 +1,22 @@
+
+@layer base {
+
+.ct-src{
+  font-size:11px;font-weight:600;letter-spacing:.01em;text-transform:none;
+  color:var(--sec);white-space:nowrap;
+  border:0;border-radius:0;background:none;padding:0;
+}
+.ct-src-google{color:var(--sec);}
+.ct-src-osm{color:var(--sec);}
+.lead-row .lead-src{font-size:10px;font-weight:600;letter-spacing:.01em;border-radius:0;padding:0;}
+.lead-src--google{color:var(--sec);}
+.lead-src--osm{color:var(--sec);}
+.cl-src{
+  font-size:10px;font-weight:600;letter-spacing:.01em;text-transform:none;
+  color:var(--sec);white-space:nowrap;
+  border:0;border-radius:0;background:none;padding:0;
+}
+.cl-src--google{color:#93c5fd;}
+.cl-src--osm{color:#86efac;}
+
+}

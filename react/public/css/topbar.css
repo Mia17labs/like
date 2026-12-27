@@ -1,0 +1,85 @@
+
+@layer base {
+
+@media (min-width:861px) and (max-width:1100px){
+  #appTopbar.topbar{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;padding:8px 12px;contain:none;overflow:visible;}
+  #appTopbar .topbar-left{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;min-width:0;width:auto;}
+  #appTopbar .topbar-right{display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-end;gap:4px;min-width:0;}
+  #appTopbar .topbar-actions{display:flex;flex-wrap:nowrap;gap:4px;min-width:0;}
+  #appTopbar .topbar-actions .btn{white-space:nowrap;flex:0 0 auto;min-width:0;}
+  #appTopbar .fx-clock{flex:0 1 auto;min-width:0;display:flex;align-items:center;}
+  #appTopbar .fx-clock-core{display:flex;align-items:center;gap:6px;min-width:0;flex-shrink:1;padding:5px 8px;background:none;border:0;box-shadow:none;}
+  #appTopbar .nav-hist{display:flex;flex-shrink:0;gap:4px;margin-left:2px;align-items:center;}
+  #appTopbar .fx-clock-date{display:none}
+  #appTopbar .bg-jobs-label{display:none}
+  #appTopbar #btnWorkMode{display:none}
+  #appTopbar .fx-unit-sec{display:none}
+  #appTopbar .fx-clock-digits{gap:2px;}
+}
+
+@media (max-width:860px){
+  #appTopbar.topbar{contain:none;overflow:visible;gap:6px 8px;padding:8px 10px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;}
+  #appTopbar .topbar-right{grid-column:3;grid-row:1;width:auto;justify-content:flex-end;gap:6px;display:flex;flex-wrap:nowrap;}#appTopbar .topbar-actions{display: flex;align-items: center;flex-wrap:nowrap;gap:6px;}
+}
+
+@media (max-width:390px){
+  #appTopbar #btnBugReport span{display:none;}
+  #appTopbar #btnTopConnect span{display:none;}
+  #appTopbar .topbar-left{gap:6px;}
+  #appTopbar .fx-clock-core{padding:4px 6px;gap:4px;}
+  #appTopbar .topbar-right{gap:6px;justify-content:flex-end;}
+  #appTopbar .topbar-actions{gap:6px;justify-content:flex-end;flex-wrap:nowrap;}
+  #appTopbar #btnTopConnect{width:auto;flex:0 1 auto;justify-content:center;}
+}
+@media (max-width:340px){
+  #appTopbar.topbar{padding:6px 8px;gap:6px;}
+  #appTopbar .fx-clock-core{padding:3px 5px;gap:3px;font-size:11px;}
+  #appTopbar .topbar-right{gap:4px;}
+  #appTopbar .topbar-actions .btn{padding:5px 8px;font-size:11px;}
+}
+
+.topbar-center{display:none;align-items:center;justify-content:center;flex:0 1 auto;min-width:0;pointer-events:none;overflow:hidden}
+.topbar-center img{width:clamp(60px,10vw,84px);height:20px;object-fit:contain;object-position:center;display:block;opacity:.92;max-width:100%}
+@media (max-width:860px){
+  #appTopbar .topbar-center{display:flex;flex:0 1 84px;min-width:0;max-width:84px;position:static;transform:none;z-index:auto;justify-self:center;align-self:center;grid-column:2;grid-row:1;}
+}
+@media (min-width:861px){
+  #appTopbar .topbar-center{display:none}
+}
+@media (max-width:520px){
+  #appTopbar .topbar-center{flex:0 1 64px;max-width:64px}
+  #appTopbar .topbar-center img{width:64px;height:18px}
+}
+
+@media (max-width:860px){#appTopbar .topbar-left{display: flex;flex: 1 1 auto;align-items: center;overflow: visible;min-width:0;width:auto;justify-content:flex-start;gap:8px;flex-wrap:nowrap;}#appTopbar .fx-clock-core{flex:none;gap:8px;padding:5px 8px;background:none;border:0;box-shadow:none;}#appTopbar .fx-clock-digits{align-items:center;font-variant-numeric:tabular-nums;display: flex;flex:none;font-size: 13px;font-weight: 700;gap:4px;}#appTopbar .fx-clock-meta{flex:none;}#appTopbar .nav-hist{display: flex;gap:4px;flex-shrink:0;margin-left:6px;}#appTopbar .nav-hist .btn{padding: 5px 8px;min-width:32px;}
+}
+@media (max-width:560px){
+  #appTopbar #btnBugReport span{display:none}
+  #appTopbar #btnBugReport{padding:6px 8px;min-width:32px}
+  #btnWorkMode{display:none}
+}
+@media (max-width:390px){#appTopbar.topbar{border-radius:16px;gap:4px;padding:6px 8px;}
+  #appTopbar .fx-clock-digits{gap:1px;font-size:12px}
+  #appTopbar .nav-hist .btn{padding:4px 6px;min-width:28px}
+}
+
+@media (max-width:600px){
+  #appTopbar .nav-hist, #appTopbar .topbar-toggle{display:none;}
+}
+@media (max-width:390px){
+  #appTopbar .fx-clock-core{gap:4px;padding:4px 6px;}
+}
+
+@media (max-width:319px){
+  #appTopbar .topbar-center{display:none;}
+  #appTopbar .topbar-right{gap:4px;}
+  #appTopbar .topbar-actions{gap:4px;}
+  #appTopbar .topbar-actions .btn{min-width:30px;padding:5px 6px;}
+}
+
+@media (max-width:319px){
+  #appTopbar.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;}
+  #appTopbar .topbar-left, #appTopbar .topbar-right{flex:none;}
+  #appTopbar .topbar-right{margin-left:auto;}
+}
+}

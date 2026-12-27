@@ -1,0 +1,32 @@
+# MiaLike — runtime data and build artifacts.
+node_modules
+dist/
+TESTREAL/
+APP/
+Buildapp/
+test-results/
+.playwright-mcp/
+coverage/
+.hallmark/
+# Local-grade backend: the server regenerates its secret and seed only on boot.
+react/server/data/*
+server/data/*
+# Local backups and packages.
+*.tgz
+backup-local/
+# macOS / logs.
+.DS_Store
+__MACOSX/
+*.log
+npm-debug.log*
+# Local environment.
+.env
+.env.*
+!react/.env.example
+# Temporary Supabase CLI state (local link, regenerable).
+supabase/.temp/
+
+/landing/
+/tools/landing-preview.mjs
+/react/e2e/landing.spec.mjs
+/docs/landing.md

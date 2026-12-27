@@ -1,0 +1,20 @@
+export const OBJECTIONS = [
+    ['«Es muy caro»', 'Ancla con el coste de oportunidad: ¿cuántos clientes se pierden cada semana por no aparecer bien en Maps o sin reservas online? Con 2–3 clientes nuevos al mes el pack se paga en el primer trimestre. Ofrece desglose: setup único + cuota mensual vs publicidad suelta.'],
+    ['«Ya tengo Facebook / Instagram»', 'Las redes son alquiler: el algoritmo decide si te ven. La web + ficha es el local propio. Quien busca en Google elige antes de mirar el feed. Redes complementan; no sustituyen.'],
+    ['«No tengo tiempo»', 'Por eso mismo: nosotros montamos. Solo 20 minutos de fotos y datos; en pocos días web publicada y ficha al día. Tú sigues atendiendo.'],
+    ['«Ya me hicieron una y no funcionó»', 'Seguro faltó SEO local, ficha conectada o sistema de reseñas. En 5 minutos enseña el prototipo con su nombre y sector: si no convence, no paga. Cierra con prueba visual.'],
+    ['«Lo voy a pensar»', 'Perfecto. ¿Qué duda queda: precio, plazo o resultado? Aclara la objeción real. Envía el prototipo por WhatsApp ahora y fija 10 minutos el jueves. Fecha > “ya te llamo”.'],
+    ['«Mi sobrino / un amigo me lo hace»', 'Bien tener ayuda. La diferencia es el sistema: SEO local, ficha, reseñas y seguimiento. ¿Se encargará también de posicionar y responder reseñas cada mes? Si no, propon mantenimiento y que el diseño lo haga él.'],
+    ['«Ahora no es buen momento»', '¿Temporada, caja o cambio de local? Si es caja, fracciona setup en 2–3 meses. Si es temporada, lanza 2 semanas antes del pico. Deja el prototipo guardado con su nombre.'],
+    ['«Ya aparezco en Google»', 'Aparecer ≠ convertir. Muchos salen sin fotos, horarios, reserva ni reseñas respondidas. El pack optimiza ficha + web + reseñas para que te elijan a ti.'],
+    ['«Prefiero pagar solo publicidad»', 'Ads sin destino bueno queman presupuesto. Sin web/ficha claras el clic aterriza mal. Combina poco de ads + base sólida: el coste por cliente baja.'],
+    ['«No me fío de internet»', 'Entendido. Por eso demos con su nombre real, sin compromiso. Si el prototipo no le parece su negocio, no seguimos. Confianza con prueba, no con discurso.'],
+    ['«Solo quiero el logo / una página simple»', 'Se puede empezar mínimo. Mejor un MVP claro (1 página + ficha + WhatsApp) que un proyecto eterno. Luego escalamos cuando haya resultados.'],
+    ['«Mis clientes son de boca a boca»', 'El boca a boca sigue; Google es el “boca a boca” de quien no te conoce aún. Cada reseña sin web es una recomendación a medias.'],
+    ['«Ya tengo web pero antigua»', 'Perfecto: hay base. El salto es velocidad móvil, ficha unida, CTAs y reseñas. Muestra antes/después del prototipo sobre su marca.'],
+    ['«Quiero pensarlo con mi socio»', 'Genial. ¿Le reenvío el prototipo y el resumen en un solo mensaje para que lo veáis juntos? Propón hora corta con los dos.'],
+    ['«Mandame info por escrito»', 'Claro: te dejo en WhatsApp el resumen + prototipo. Sin PDF eterno: 1 pantalla y siguiente paso concreto.'],
+    ['«Otro me lo deja más barato»', 'Compara alcance: ¿incluye ficha, reseñas, mantenimiento y seguimiento? Precio bajo sin sistema sale caro. Ofrece desglose transparente.'],
+    ['«No quiero cuotas mensuales»', 'Se puede plantear setup + periodo cerrado. La cuota cubre hosting, cambios y reseñas; sin ella la web se queda muerta en 6 meses.'],
+    ['«Háblame solo por WhatsApp»', 'Perfecto, ese es el canal. Mensaje corto, prototipo y pregunta de cierre. Sin presión de llamada.']
+];

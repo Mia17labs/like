@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-23",
+ "lcAddListener": 90,
+ "lcRemoveListener": 17,
+ "lcSetTimeout": 99,
+ "lcSetInterval": 13,
+ "lcClearTimeout": 41,
+ "lcClearInterval": 12,
+ "lcPersistSync": 8,
+ "lcPersistDebounced": 101,
+ "lcMutationObserver": 1,
+ "lcUseEffect": 77,
+ "lcPersistWrappers": 0,
+ "lcBootImports": 44,
+ "lcExhaustiveDeps": 0
+}

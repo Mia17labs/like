@@ -1,0 +1,24 @@
+
+@layer base {
+.hub-header-solo{flex-direction:column;align-items:center;justify-content:center;gap:12px;position:relative;}
+.hub-header-solo .hub-brand{margin-bottom:0;}
+.hub-header-solo .hub-meta{
+  position:static;transform:none;
+  width:100%;align-items:center;justify-content:center;display:flex;flex-wrap:wrap;gap:8px;
+}
+.hub-header-solo .hub-logo{
+  width:64px;height:64px;border-radius:19px;padding:8px;
+}
+.hub-header-solo .hub-logo img{width:100%;height:auto;max-height:80px;object-fit:contain;object-position:center;display:block;background:transparent;}
+
+.hub-header-solo .avatar-picker{
+  position:absolute;top:100%;left:50%;transform:translateX(-50%);
+  margin-top:6px;z-index:var(--z-app);
+  width:max-content;max-width:calc(100vw - 32px);
+  justify-content:center;
+  padding:10px 12px;border-radius:16px;
+  border:1px solid rgba(255,255,255,.1);
+  background:rgba(10,13,22,.9);
+  box-shadow:0 24px 80px rgba(0,0,0,.45);
+}
+}

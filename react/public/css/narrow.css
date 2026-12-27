@@ -1,0 +1,28 @@
+
+@layer base {
+@media (max-width:319px){
+  :where(#root, #appTopbar, #loginGate, #hubGate) :where(*){min-width:0;overflow-wrap:anywhere;}
+  :where(#root, #loginGate, #hubGate) :where(img, svg, video, canvas){max-width:100%;}
+  :where(#root, #loginGate, #hubGate) :where(.btn, button){max-width:100%;}
+  #appTopbar .topbar-left, #appTopbar .topbar-right{flex:0 1 auto;max-width:100%;}
+  #appTopbar .fx-clock-core, #appTopbar .topbar-actions{flex-wrap:wrap;}
+
+  #loginGate .login-rights{position:static;padding:12px 4px 0;}
+}
+
+@media (max-width:200px){
+  #loginGate.login-gate, #hubGate.hub-gate{padding:6px;}
+  #loginGate .login-card{padding:16px 10px;}
+  #loginGate .login-welcome{font-size:20px;}
+  .app{padding:4px 4px 0;}
+  .card-pad{padding:10px;}
+  #appTopbar.topbar{padding:4px;gap:4px;}
+  #appTopbar .topbar-actions{gap:3px;}
+  #appTopbar .topbar-actions .btn{min-width:26px;padding:4px;}
+  #appTopbar .topbar-refresh{width:28px;height:28px;}
+}
+
+@media (max-height:500px){
+  #loginGate .login-rights{position:static;padding:12px 4px 0;}
+}
+}

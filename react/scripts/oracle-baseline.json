@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-23",
+ "declares": 0,
+ "declaresPriv": 0,
+ "declaresCat": {
+  "vendor": 0,
+  "harness": 0,
+  "seam": 0,
+  "resto": 0
+ },
+ "gcUsos": 0,
+ "gcFicheros": 0,
+ "gcPublishes": 0,
+ "sCodigo": 0,
+ "bridgePublishes": 0,
+ "bootPublishesEstrictos": 0,
+ "bootPublishesCast": 0,
+ "bootPublishes": 0,
+ "e2eWindowS": 0,
+ "e2eShowView": 0,
+ "byIdUsos": 1,
+ "renderNodeCalls": [],
+ "anyNuevos": 0,
+ "important": 0,
+ "todoMarkers": 0,
+ "lcTextContent": 6,
+ "maxLocProd": 757,
+ "maxLocFile": "src/store/slices/misc-core.ts"
+}

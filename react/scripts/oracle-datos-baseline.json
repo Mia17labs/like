@@ -1,0 +1,20 @@
+{
+ "fecha": "2026-12-23",
+ "seedFicticios": 0,
+ "mialikelocal": 3,
+ "exampleCom": 0,
+ "geoMaps": 0,
+ "nationalZones": 0,
+ "fallbacksFabrica": 0,
+ "detalle": {
+  "seedFicticios": [],
+  "mialikelocal": [
+   "src/core/state.ts:1",
+   "src/domains/genera/media-providers.ts:2"
+  ],
+  "exampleCom": [],
+  "geoMaps": [],
+  "nationalZones": [],
+  "fallbacksFabrica": []
+ }
+}
